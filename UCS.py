@@ -1,11 +1,3 @@
-"""
-AMCS2104 - Fundamentals of Artificial Intelligence
-Assignment: Missionaries and Cannibals Problem
-Algorithm: Uniform-Cost Search (UCS)
-Student Name: [YOUR NAME]
-Student ID: [YOUR ID]
-"""
-
 import heapq
 import time
 
@@ -38,7 +30,6 @@ class Node:
 
 
 class MissionariesCannibalsUCS:
-    """UCS Solver for Missionaries and Cannibals Problem"""
     
     def __init__(self, total_m, total_c, boat_capacity, start_state, goal_state=(0, 0, "R")):
         self.total_m = total_m
@@ -78,7 +69,7 @@ class MissionariesCannibalsUCS:
         return True
     
     def get_successors(self, state):
-        """Generate all valid successor states"""
+        """all valid successor states"""
         m, c, boat = state
         successors = []
         
@@ -205,7 +196,6 @@ class MissionariesCannibalsUCS:
 
 
 def convert_boat(boat):
-    """Convert 'L' to 'left' and 'R' to 'right'"""
     if boat == "L":
         return "left"
     else:
@@ -232,7 +222,6 @@ def print_solution_path(result, total_m, total_c):
 
 
 def print_failed_path(result, total_m, total_c):
-    """Print the path until stuck (like the image format)"""
     if result['success']:
         return
     
@@ -264,7 +253,6 @@ def print_failed_path(result, total_m, total_c):
 
 
 def print_results_table(results):
-    """Print results in the exact format from the image"""
     print("\n" + "=" * 100)
     print("OVERALL SUMMARY")
     print("=" * 100)
